@@ -14,6 +14,9 @@ export const App = () => {
           Edit <span className="bg-[#e5ebee]  px-1 py-0.5 rounded">src/client/App.tsx</span> to get
           started.
         </p>
+        <p className="text-lg text-blue-600 font-semibold">
+           Setup completed by Adarsh Dubey!
+        </p>
         <ul>
           <li>Purv</li>
           <li>Om</li>
